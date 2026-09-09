@@ -1,0 +1,490 @@
+{"kind":"deck","id":"pr/09jbti","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"","type":"master","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"标题幻灯片","type":"title","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"subtitle","type":"subtitle","textPreview":"单击此处编辑母版副标题样式"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"标题和内容","type":"obj","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"2","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"节标题","type":"secHead","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout4.xml","name":"两栏内容","type":"twoObj","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"2","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"3","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout5.xml","name":"比较","type":"twoTxTwoObj","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式"},{"name":"3","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式"},{"name":"5","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout6.xml","name":"仅标题","type":"titleOnly","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout7.xml","name":"空白","type":"blank","placeholders":[{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout8.xml","name":"内容与标题","type":"objTx","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"2","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout9.xml","name":"图片与标题","type":"picTx","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"picture","type":"picture"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout10.xml","name":"标题和竖排文字","type":"vertTx","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout11.xml","name":"垂直排列标题与\n文本","type":"vertTitleAndTx","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2018/6/23"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"2026","textShapes":8}
+{"kind":"shape","id":"sh/i1w3yp8f","slide":1,"name":"cover-divider-1","bbox":[420,72,0,576]}
+{"kind":"shape","id":"sh/547294r6","slide":1,"name":"cover-accent-2","bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/7qp4be9c","slide":1,"name":"cover-year-3","text":"2026","textPreview":"2026","textChars":4,"textLines":1,"bbox":[72,330,160,38]}
+{"kind":"textbox","id":"sh/65g3298r","slide":1,"name":"cover-title-4","text":"元动力","textPreview":"元动力","textChars":3,"textLines":1,"bbox":[500,132,650,90]}
+{"kind":"textbox","id":"sh/ts7md4r2","slide":1,"name":"cover-subtitle-5","text":"运动康复智能平台","textPreview":"运动康复智能平台","textChars":8,"textLines":1,"bbox":[500,224,650,68]}
+{"kind":"textbox","id":"sh/sryl4zqx","slide":1,"name":"cover-thesis-6","text":"让专业康复日常可达，让恢复过程持续可跟踪","textPreview":"让专业康复日常可达，让恢复过程持续可跟踪","textChars":20,"textLines":1,"bbox":[500,320,640,42]}
+{"kind":"shape","id":"sh/fu94fe98","slide":1,"name":"line-7","bbox":[500,400,610,0]}
+{"kind":"textbox","id":"sh/utg3698n","slide":1,"name":"text-8","text":"项目负责人  汤婷婷","textPreview":"项目负责人  汤婷婷","textChars":10,"textLines":1,"bbox":[500,432,300,32]}
+{"kind":"textbox","id":"sh/wn6dc7eh","slide":1,"name":"text-9","text":"指导教师  黄丹    企业导师  蒋懿","textPreview":"指导教师  黄丹    企业导师  蒋懿","textChars":20,"textLines":1,"bbox":[500,476,520,32]}
+{"kind":"textbox","id":"sh/hofulsf2","slide":1,"name":"text-10","text":"团队成员  李文正 / 罗文志 / 曾益之 / 王天乐","textPreview":"团队成员  李文正 / 罗文志 / 曾益之 / 王天乐","textChars":27,"textLines":1,"bbox":[500,518,620,32]}
+{"kind":"textbox","id":"sh/ul4vaxgb","slide":1,"name":"text-11","text":"湖南科技大学 · 体育学院","textPreview":"湖南科技大学 · 体育学院","textChars":13,"textLines":1,"bbox":[500,596,420,30]}
+{"kind":"image","id":"im/pgr2tcf2","slide":1,"name":"","geometry":"roundRect","alt":"元动力 App 图标","bbox":[92,112,168,168]}
+{"kind":"notes","id":"nt/y90nupkv","slide":1,"text":"开场用一句话界定项目：我们不是把医院搬到手机里，而是让医院之外的大量日常运动康复需求获得专业、连续、可追踪的服务。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第1、3、5页\n- app/src/main/res/drawable-nodpi/new_app_icon.png"}
+{"kind":"slide","id":"sl/hwbqtkby","slide":2,"title":"大量运动不适，卡在“医院之外、健身之上”","textShapes":10}
+{"kind":"textbox","id":"sh/mxgjm5s7","slide":2,"name":"slide-title-12","text":"大量运动不适，卡在“医院之外、健身之上”","textPreview":"大量运动不适，卡在“医院之外、健身之上”","textChars":20,"textLines":1,"bbox":[72,60,1050,72]}
+{"kind":"shape","id":"sh/9072xkry","slide":2,"name":"title-accent-13","bbox":[72,142,132,0]}
+{"kind":"textbox","id":"sh/ozy1ofad","slide":2,"name":"page-marker-14","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1148,62,60,32]}
+{"kind":"textbox","id":"sh/b29kza94","slide":2,"name":"page-number-15","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/x4r21kru","slide":2,"name":"rect-16","bbox":[72,186,610,98]}
+{"kind":"textbox","id":"sh/w3i1sfa9","slide":2,"name":"text-17","text":"医院康复科","textPreview":"医院康复科","textChars":5,"textLines":1,"bbox":[96,210,180,34]}
+{"kind":"textbox","id":"sh/r65knqtk","slide":2,"name":"text-18","text":"擅长术后、神经与复杂康复\n专业性强，但日常需求进入门槛高","textPreview":"擅长术后、神经与复杂康复 | 专业性强，但日常需求进入门槛高","textChars":28,"textLines":2,"bbox":[292,203,360,60]}
+{"kind":"shape","id":"sh/q5wjelsz","slide":2,"name":"rect-19","bbox":[72,306,610,126]}
+{"kind":"textbox","id":"sh/ove9o7yd","slide":2,"name":"text-20","text":"服务空档","textPreview":"服务空档","textChars":4,"textLines":1,"bbox":[96,337,180,42]}
+{"kind":"textbox","id":"sh/9wnqhczy","slide":2,"name":"text-21","text":"扭伤、拉伤、跑步膝、肩颈腰背不适\n需要及时判断、连续训练和过程反馈","textPreview":"扭伤、拉伤、跑步膝、肩颈腰背不适 | 需要及时判断、连续训练和过程反馈","textChars":33,"textLines":2,"bbox":[292,326,360,80]}
+{"kind":"shape","id":"sh/mtwrmxg7","slide":2,"name":"rect-22","bbox":[72,454,610,98]}
+{"kind":"textbox","id":"sh/nu58f2hs","slide":2,"name":"text-23","text":"商业健身房","textPreview":"商业健身房","textChars":5,"textLines":1,"bbox":[96,478,180,34]}
+{"kind":"textbox","id":"sh/wjy9sry9","slide":2,"name":"text-24","text":"擅长增肌、减脂与体能训练\n缺少针对损伤的评估与连续干预","textPreview":"擅长增肌、减脂与体能训练 | 缺少针对损伤的评估与连续干预","textChars":27,"textLines":2,"bbox":[292,471,360,60]}
+{"kind":"textbox","id":"sh/xk7qlczu","slide":2,"name":"text-25","text":"元动力聚焦中间地带：以专业评估建立边界，以持续跟踪完成恢复。","textPreview":"元动力聚焦中间地带：以专业评估建立边界，以持续跟踪完成恢复。","textChars":30,"textLines":1,"bbox":[72,600,1030,42]}
+{"kind":"image","id":"im/7eh0ny1c","slide":2,"name":"","geometry":"roundRect","alt":"校内康复实践场景","bbox":[760,182,448,420]}
+{"kind":"notes","id":"nt/hwbqtkby","slide":2,"text":"先建立项目存在的必要性。强调元动力不是替代医院，也不是普通健身服务，而是补足日常运动损伤和慢性不适的连续服务空档。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第9-10页\n- build/ppt-final-20260816/assets/pdf/p19_img06.jpg"}
+{"kind":"slide","id":"sl/ofy9wn61","slide":3,"title":"03","textShapes":19}
+{"kind":"textbox","id":"sh/by1svqlc","slide":3,"name":"page-marker-26","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[72,62,56,42]}
+{"kind":"textbox","id":"sh/cza94vmx","slide":3,"name":"slide-title-27","text":"同一套服务闭环，承接五类高频康复需求","textPreview":"同一套服务闭环，承接五类高频康复需求","textChars":18,"textLines":1,"bbox":[144,60,1036,72]}
+{"kind":"shape","id":"sh/d0jax03i","slide":3,"name":"title-accent-28","bbox":[144,142,154,0]}
+{"kind":"textbox","id":"sh/298ryl4v","slide":3,"name":"page-number-29","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/3ah8rqlg","slide":3,"name":"text-30","text":"核心用户","textPreview":"核心用户","textChars":4,"textLines":1,"bbox":[72,190,160,30]}
+{"kind":"textbox","id":"sh/obq90bml","slide":3,"name":"text-31","text":"在校学生","textPreview":"在校学生","textChars":4,"textLines":1,"bbox":[72,230,380,70]}
+{"kind":"textbox","id":"sh/pcjqtg36","slide":3,"name":"text-32","text":"运动频率高，却缺少科学防护、损伤判断与连续恢复指导。","textPreview":"运动频率高，却缺少科学防护、损伤判断与连续恢复指导。","textChars":26,"textLines":1,"bbox":[72,316,390,92]}
+{"kind":"shape","id":"sh/m5cra54z","slide":3,"name":"line-33","bbox":[72,430,390,0]}
+{"kind":"textbox","id":"sh/n6ls3alk","slide":3,"name":"text-34","text":"扭伤 / 跑步膝 / 肩颈腰背不适","textPreview":"扭伤 / 跑步膝 / 肩颈腰背不适","textChars":17,"textLines":1,"bbox":[72,456,390,36]}
+{"kind":"textbox","id":"sh/n2l4fq98","slide":3,"name":"text-35","text":"校园运动与日常生活中的高频问题，是最适合先验证的服务入口。","textPreview":"校园运动与日常生活中的高频问题，是最适合先验证的服务入口。","textChars":29,"textLines":1,"bbox":[72,504,390,80]}
+{"kind":"shape","id":"sh/m1c3mlsn","slide":3,"name":"line-36","bbox":[560,188,0,92]}
+{"kind":"textbox","id":"sh/943mhgre","slide":3,"name":"text-37","text":"教师与教职工","textPreview":"教师与教职工","textChars":6,"textLines":1,"bbox":[582,188,260,36]}
+{"kind":"textbox","id":"sh/83ulovat","slide":3,"name":"text-38","text":"久坐不适、赛事与教学防护","textPreview":"久坐不适、赛事与教学防护","textChars":12,"textLines":1,"bbox":[582,232,260,58]}
+{"kind":"shape","id":"sh/v6l4jq94","slide":3,"name":"line-39","bbox":[890,244,0,92]}
+{"kind":"textbox","id":"sh/a5c3ql8z","slide":3,"name":"text-40","text":"社区居民","textPreview":"社区居民","textChars":4,"textLines":1,"bbox":[912,244,260,36]}
+{"kind":"textbox","id":"sh/x8nml0ra","slide":3,"name":"text-41","text":"慢性疼痛、体态与功能训练","textPreview":"慢性疼痛、体态与功能训练","textChars":12,"textLines":1,"bbox":[912,288,260,58]}
+{"kind":"shape","id":"sh/w7ulsvqp","slide":3,"name":"line-42","bbox":[548,392,0,92]}
+{"kind":"textbox","id":"sh/ja54na9g","slide":3,"name":"text-43","text":"青少年","textPreview":"青少年","textChars":3,"textLines":1,"bbox":[570,392,260,36]}
+{"kind":"textbox","id":"sh/i9w3u58v","slide":3,"name":"text-44","text":"体态筛查、矫正与运动防护","textPreview":"体态筛查、矫正与运动防护","textChars":12,"textLines":1,"bbox":[570,436,260,58]}
+{"kind":"shape","id":"sh/e10f2twf","slide":3,"name":"line-45","bbox":[904,460,0,92]}
+{"kind":"textbox","id":"sh/f29gbyx0","slide":3,"name":"text-46","text":"老年群体","textPreview":"老年群体","textChars":4,"textLines":1,"bbox":[926,460,260,36]}
+{"kind":"textbox","id":"sh/03ix43e5","slide":3,"name":"text-47","text":"功能保持、居家康复指导","textPreview":"功能保持、居家康复指导","textChars":11,"textLines":1,"bbox":[926,504,260,58]}
+{"kind":"textbox","id":"sh/14ryd8fq","slide":3,"name":"text-48","text":"共同任务","textPreview":"共同任务","textChars":4,"textLines":1,"bbox":[548,590,130,30]}
+{"kind":"textbox","id":"sh/6d0fytg3","slide":3,"name":"text-49","text":"防护判断 · 疼痛记录 · 体态筛查 · 训练复评","textPreview":"防护判断 · 疼痛记录 · 体态筛查 · 训练复评","textChars":25,"textLines":1,"bbox":[690,584,470,42]}
+{"kind":"textbox","id":"sh/re9g7yxo","slide":3,"name":"text-50","text":"低门槛进入  /  专业边界判断  /  持续执行","textPreview":"低门槛进入  /  专业边界判断  /  持续执行","textChars":25,"textLines":1,"bbox":[72,630,1080,34]}
+{"kind":"notes","id":"nt/ofy9wn61","slide":3,"text":"不要逐一念人群描述，而是指出它们的共同服务逻辑：容易发生、反复出现、需要长期执行，正适合线上工具和线下专业服务协同。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第10页"}
+{"kind":"slide","id":"sl/jyx0ra1s","slide":4,"title":"线上评估、线下干预、持续跟踪形成完整闭环","textShapes":15}
+{"kind":"shape","id":"sh/e9sj2tsv","slide":4,"name":"title-spine-51","bbox":[72,60,10,68]}
+{"kind":"textbox","id":"sh/1cj2d8b6","slide":4,"name":"slide-title-52","text":"线上评估、线下干预、持续跟踪形成完整闭环","textPreview":"线上评估、线下干预、持续跟踪形成完整闭环","textChars":20,"textLines":1,"bbox":[104,60,1054,72]}
+{"kind":"textbox","id":"sh/0ba143al","slide":4,"name":"page-marker-53","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1154,68,54,32]}
+{"kind":"textbox","id":"sh/rm1k7yt4","slide":4,"name":"page-number-54","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/ql8jytsj","slide":4,"name":"line-55","bbox":[330,290,190,80]}
+{"kind":"shape","id":"sh/doj29oba","slide":4,"name":"line-56","bbox":[760,280,150,90]}
+{"kind":"textbox","id":"sh/sna103ap","slide":4,"name":"text-57","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[394,294,60,48]}
+{"kind":"textbox","id":"sh/3ihk3et8","slide":4,"name":"text-58","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[815,302,60,48]}
+{"kind":"textbox","id":"sh/ih8ju9sn","slide":4,"name":"text-59","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[72,190,60,32]}
+{"kind":"textbox","id":"sh/kbm987y5","slide":4,"name":"text-60","text":"线上评估","textPreview":"线上评估","textChars":4,"textLines":1,"bbox":[72,230,290,52]}
+{"kind":"textbox","id":"sh/5cva1cfq","slide":4,"name":"text-61","text":"体态自测 / 疼痛记录\n视频沟通 / 风险提示\n明确是否需线下或转介","textPreview":"体态自测 / 疼痛记录 | 视频沟通 / 风险提示 | 明确是否需线下或转介","textChars":34,"textLines":3,"bbox":[72,304,270,126]}
+{"kind":"textbox","id":"sh/i94r6xgz","slide":4,"name":"text-62","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[482,316,60,32]}
+{"kind":"textbox","id":"sh/jadsz2xk","slide":4,"name":"text-63","text":"线下干预","textPreview":"线下干预","textChars":4,"textLines":1,"bbox":[482,356,290,52]}
+{"kind":"textbox","id":"sh/w72947yt","slide":4,"name":"text-64","text":"功能评估 / 精准治疗\n运动防护 / 康复训练\n场地、设备与康复师承接","textPreview":"功能评估 / 精准治疗 | 运动防护 / 康复训练 | 场地、设备与康复师承接","textChars":35,"textLines":3,"bbox":[482,430,280,126]}
+{"kind":"textbox","id":"sh/x8vaxsfe","slide":4,"name":"text-65","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[900,190,60,32]}
+{"kind":"textbox","id":"sh/a5kr2xg3","slide":4,"name":"text-66","text":"持续跟踪","textPreview":"持续跟踪","textChars":4,"textLines":1,"bbox":[900,230,280,52]}
+{"kind":"textbox","id":"sh/v6tsv2xo","slide":4,"name":"text-67","text":"康复打卡 / 复评提醒\n疼痛与活动度变化\n远程指导与方案调整","textPreview":"康复打卡 / 复评提醒 | 疼痛与活动度变化 | 远程指导与方案调整","textChars":30,"textLines":3,"bbox":[900,304,280,126]}
+{"kind":"shape","id":"sh/g36tgryd","slide":4,"name":"line-68","bbox":[72,588,1136,0]}
+{"kind":"textbox","id":"sh/h4fa9wfy","slide":4,"name":"text-69","text":"一次服务解决当下问题，连续数据支撑后续判断。","textPreview":"一次服务解决当下问题，连续数据支撑后续判断。","textChars":22,"textLines":1,"bbox":[72,610,960,38]}
+{"kind":"notes","id":"nt/jyx0ra1s","slide":4,"text":"这是全场核心模式页。说明线上不是为了替代治疗，而是完成触达、记录和跟踪；线下负责专业评估与干预；两者通过数据和复评闭环。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第3、10-15页\n- 22元动力运动康复智能平台开发赋能运动康复实践汤婷婷.pptx，第3页"}
+{"kind":"slide","id":"sl/i107q5of","slide":5,"title":"可运行原型已串联评估、记录、打卡与预约","textShapes":12}
+{"kind":"textbox","id":"sh/qd0bahob","slide":5,"name":"slide-title-70","text":"可运行原型已串联评估、记录、打卡与预约","textPreview":"可运行原型已串联评估、记录、打卡与预约","textChars":19,"textLines":1,"bbox":[72,60,1050,72]}
+{"kind":"shape","id":"sh/dgbulwnm","slide":5,"name":"title-accent-71","bbox":[72,142,132,0]}
+{"kind":"textbox","id":"sh/cf2tcr61","slide":5,"name":"page-marker-72","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1148,62,60,32]}
+{"kind":"textbox","id":"sh/z2tcnm5s","slide":5,"name":"page-number-73","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/yhkbe1o7","slide":5,"name":"phone-frame-74","bbox":[72,176,292,430]}
+{"kind":"textbox","id":"sh/032tgr6d","slide":5,"name":"text-75","text":"体态评估","textPreview":"体态评估","textChars":4,"textLines":1,"bbox":[72,620,292,30]}
+{"kind":"textbox","id":"sh/n6dcr65o","slide":5,"name":"text-76","text":"形成报告入口","textPreview":"形成报告入口","textChars":6,"textLines":1,"bbox":[72,652,292,24]}
+{"kind":"shape","id":"sh/m5kbi1oj","slide":5,"name":"phone-frame-77","bbox":[430,224,204,350]}
+{"kind":"textbox","id":"sh/x4vedgvm","slide":5,"name":"text-78","text":"疼痛记录","textPreview":"疼痛记录","textChars":4,"textLines":1,"bbox":[430,588,204,30]}
+{"kind":"textbox","id":"sh/ahkvi1cb","slide":5,"name":"text-79","text":"沉淀恢复变化","textPreview":"沉淀恢复变化","textChars":6,"textLines":1,"bbox":[430,620,204,24]}
+{"kind":"shape","id":"sh/v2twb6dw","slide":5,"name":"phone-frame-80","bbox":[696,182,218,374]}
+{"kind":"textbox","id":"sh/58vehgvy","slide":5,"name":"text-81","text":"康复打卡","textPreview":"康复打卡","textChars":4,"textLines":1,"bbox":[696,570,218,30]}
+{"kind":"textbox","id":"sh/i54fmlc7","slide":5,"name":"text-82","text":"推动计划执行","textPreview":"推动计划执行","textChars":6,"textLines":1,"bbox":[696,602,218,24]}
+{"kind":"shape","id":"sh/j6dwfqds","slide":5,"name":"phone-frame-83","bbox":[970,250,196,326]}
+{"kind":"textbox","id":"sh/tcfel0vu","slide":5,"name":"text-84","text":"预约闭环","textPreview":"预约闭环","textChars":4,"textLines":1,"bbox":[970,590,196,30]}
+{"kind":"textbox","id":"sh/hgrmpwj2","slide":5,"name":"text-85","text":"完成时段确认","textPreview":"完成时段确认","textChars":6,"textLines":1,"bbox":[970,622,196,24]}
+{"kind":"shape","id":"sh/gfi5grih","slide":5,"name":"status-bg-86","bbox":[932,36,244,32]}
+{"kind":"textbox","id":"sh/fe94nm1w","slide":5,"name":"status-text-87","text":"已验证 Android 原型","textPreview":"已验证 Android 原型","textChars":14,"textLines":1,"bbox":[932,40,244,24]}
+{"kind":"image","id":"im/g7atobq5","slide":5,"name":"","geometry":"roundRect","alt":"体态评估","bbox":[79,183,278,416]}
+{"kind":"image","id":"im/rqdw7qls","slide":5,"name":"","geometry":"roundRect","alt":"疼痛记录","bbox":[437,231,190,336]}
+{"kind":"image","id":"im/jmdw3qlg","slide":5,"name":"","geometry":"roundRect","alt":"康复打卡","bbox":[703,189,204,360]}
+{"kind":"image","id":"im/vitwz65k","slide":5,"name":"","geometry":"roundRect","alt":"预约闭环","bbox":[977,257,182,312]}
+{"kind":"notes","id":"nt/i107q5of","slide":5,"text":"用真实截图证明团队已经从概念走到可运行原型。截图中的分数、用户、订单和门店均为演示数据，只证明流程，不作为业务经营数据。\n\n[Sources]\n- docs/ui-posture-report-v2.png\n- docs/ui-pain-record-v3.png\n- docs/ui-rehab-checkin-v2.png\n- docs/verification/ui-booking-success-v3.png"}
+{"kind":"slide","id":"sl/x8f69ofe","slide":6,"title":"06","textShapes":22}
+{"kind":"textbox","id":"sh/lkrqp4ra","slide":6,"name":"page-marker-88","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[72,48,90,60]}
+{"kind":"textbox","id":"sh/yhg7epsj","slide":6,"name":"slide-title-89","text":"原型已经能演示，生产化能力仍需分阶段补齐","textPreview":"原型已经能演示，生产化能力仍需分阶段补齐","textChars":20,"textLines":1,"bbox":[174,64,1004,68]}
+{"kind":"textbox","id":"sh/zi98nu94","slide":6,"name":"page-number-90","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/87ipkzal","slide":6,"name":"text-91","text":"当前已验证","textPreview":"当前已验证","textChars":5,"textLines":1,"bbox":[72,188,430,42]}
+{"kind":"textbox","id":"sh/98rqt4r6","slide":6,"name":"text-92","text":"面向试点运营的下一步","textPreview":"面向试点运营的下一步","textChars":10,"textLines":1,"bbox":[690,188,480,42]}
+{"kind":"shape","id":"sh/ml07i9sv","slide":6,"name":"line-93","bbox":[628,186,0,390]}
+{"kind":"textbox","id":"sh/7m98ru9g","slide":6,"name":"text-94","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[72,256,48,32]}
+{"kind":"textbox","id":"sh/oryp8fah","slide":6,"name":"text-95","text":"Kotlin / Jetpack Compose Android 原型","textPreview":"Kotlin / Jetpack Compose Android 原型","textChars":35,"textLines":1,"bbox":[132,254,430,54]}
+{"kind":"textbox","id":"sh/pc76hkr2","slide":6,"name":"text-96","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[72,334,48,32]}
+{"kind":"textbox","id":"sh/h4bupgn6","slide":6,"name":"text-97","text":"体态报告、疼痛记录、康复打卡页面","textPreview":"体态报告、疼痛记录、康复打卡页面","textChars":16,"textLines":1,"bbox":[132,332,430,54]}
+{"kind":"textbox","id":"sh/w32twb6l","slide":6,"name":"text-98","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[72,412,48,32]}
+{"kind":"textbox","id":"sh/v2tcn650","slide":6,"name":"text-99","text":"门店—服务—康复师—时段—确认主流程","textPreview":"门店—服务—康复师—时段—确认主流程","textChars":18,"textLines":1,"bbox":[132,410,430,54]}
+{"kind":"textbox","id":"sh/u1kbu1ov","slide":6,"name":"text-100","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[72,490,48,32]}
+{"kind":"textbox","id":"sh/5svutgni","slide":6,"name":"text-101","text":"预约冲突提示与本地状态回退","textPreview":"预约冲突提示与本地状态回退","textChars":13,"textLines":1,"bbox":[132,488,430,54]}
+{"kind":"textbox","id":"sh/47mt0b6x","slide":6,"name":"text-102","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[690,256,48,32]}
+{"kind":"textbox","id":"sh/j6dcr65c","slide":6,"name":"text-103","text":"真实账号认证与角色权限","textPreview":"真实账号认证与角色权限","textChars":11,"textLines":1,"bbox":[750,254,430,54]}
+{"kind":"textbox","id":"sh/i54bylor","slide":6,"name":"text-104","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[690,334,48,32]}
+{"kind":"textbox","id":"sh/twfux0ne","slide":6,"name":"text-105","text":"服务端数据库、审计与稳定 API","textPreview":"服务端数据库、审计与稳定 API","textChars":16,"textLines":1,"bbox":[750,332,430,54]}
+{"kind":"textbox","id":"sh/svmt4v6t","slide":6,"name":"text-106","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[690,412,48,32]}
+{"kind":"textbox","id":"sh/cbe5g3ih","slide":6,"name":"text-107","text":"AI 体态识别模型和可信度评估","textPreview":"AI 体态识别模型和可信度评估","textChars":15,"textLines":1,"bbox":[750,410,430,54]}
+{"kind":"textbox","id":"sh/dcnm98zm","slide":6,"name":"text-108","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[690,490,48,32]}
+{"kind":"textbox","id":"sh/qpwnet0b","slide":6,"name":"text-109","text":"隐私授权、加密、备份与运营监控","textPreview":"隐私授权、加密、备份与运营监控","textChars":15,"textLines":1,"bbox":[750,488,430,54]}
+{"kind":"shape","id":"sh/bq547yhw","slide":6,"name":"rect-110","bbox":[72,584,1108,54]}
+{"kind":"textbox","id":"sh/0fy5k3id","slide":6,"name":"text-111","text":"边界声明：当前预约数据为本地演示数据，AI 识别与真实后端均未宣称上线。","textPreview":"边界声明：当前预约数据为本地演示数据，AI 识别与真实后端均未宣称上线。","textChars":36,"textLines":1,"bbox":[94,597,1064,30]}
+{"kind":"notes","id":"nt/x8f69ofe","slide":6,"text":"主动讲清技术边界会提升可信度。当前成果是可运行、可演示、可验证的 Android 原型；下一阶段才进入真实后端、认证、安全和 AI 能力的生产化。\n\n[Sources]\n- Android 项目源码：app/src/main/java\n- 项目验证结论：Booking 主流程采用本地内存 StateFlow 演示数据\n- 本部＋38＋汤婷婷pdf.pdf，第32页"}
+{"kind":"slide","id":"sl/gnmp4jqx","slide":7,"title":"设备、场地与训练条件，让线上需求真正落到线下","textShapes":11}
+{"kind":"textbox","id":"sh/batcbq94","slide":7,"name":"slide-title-112","text":"设备、场地与训练条件，让线上需求真正落到线下","textPreview":"设备、场地与训练条件，让线上需求真正落到线下","textChars":22,"textLines":1,"bbox":[72,60,1050,72]}
+{"kind":"shape","id":"sh/cb2tkvap","slide":7,"name":"title-accent-113","bbox":[72,142,132,0]}
+{"kind":"textbox","id":"sh/dcbud0ra","slide":7,"name":"page-marker-114","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1148,62,60,32]}
+{"kind":"textbox","id":"sh/ydkbm5sv","slide":7,"name":"page-number-115","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/kzmdova1","slide":7,"name":"equipment-label-116","bbox":[88,438,238,46]}
+{"kind":"textbox","id":"sh/l0vuh0rm","slide":7,"name":"text-117","text":"动作捕捉｜姿态与动作模式","textPreview":"动作捕捉｜姿态与动作模式","textChars":12,"textLines":1,"bbox":[102,448,210,26]}
+{"kind":"textbox","id":"sh/fi9c369c","slide":7,"name":"text-118","text":"表面肌电","textPreview":"表面肌电","textChars":4,"textLines":1,"bbox":[594,348,116,28]}
+{"kind":"textbox","id":"sh/baxkjqlk","slide":7,"name":"text-119","text":"观察肌肉募集与训练反馈","textPreview":"观察肌肉募集与训练反馈","textChars":11,"textLines":1,"bbox":[712,348,232,30]}
+{"kind":"shape","id":"sh/xcz2l03q","slide":7,"name":"line-120","bbox":[878,414,96,0]}
+{"kind":"textbox","id":"sh/cbq1sv25","slide":7,"name":"text-121","text":"训练设备","textPreview":"训练设备","textChars":4,"textLines":1,"bbox":[988,402,132,30]}
+{"kind":"textbox","id":"sh/n6x0fqlo","slide":7,"name":"text-122","text":"功能训练与恢复支持","textPreview":"功能训练与恢复支持","textChars":9,"textLines":1,"bbox":[988,436,220,28]}
+{"kind":"textbox","id":"sh/p8fih03e","slide":7,"name":"text-123","text":"校园场地","textPreview":"校园场地","textChars":4,"textLines":1,"bbox":[72,536,150,32]}
+{"kind":"textbox","id":"sh/o761ov2t","slide":7,"name":"text-124","text":"评估、训练、教学与回访都能在校内承接","textPreview":"评估、训练、教学与回访都能在校内承接","textChars":18,"textLines":1,"bbox":[72,576,454,52]}
+{"kind":"textbox","id":"sh/f2d0b6lc","slide":7,"name":"text-125","text":"功能评估  ·  精准干预  ·  运动防护  ·  康复训练  ·  复评","textPreview":"功能评估  ·  精准干预  ·  运动防护  ·  康复训练  ·  复评","textChars":38,"textLines":1,"bbox":[594,638,614,28]}
+{"kind":"image","id":"im/ips3i5on","slide":7,"name":"","geometry":"roundRect","alt":"动作捕捉分析系统","bbox":[72,178,486,322]}
+{"kind":"image","id":"im/rul4vapk","slide":7,"name":"","geometry":"roundRect","alt":"表面肌电设备","bbox":[594,178,248,158]}
+{"kind":"image","id":"im/x0fet8ze","slide":7,"name":"","geometry":"roundRect","alt":"康复训练设备","bbox":[878,200,330,196]}
+{"kind":"image","id":"im/lozex8zq","slide":7,"name":"","geometry":"roundRect","alt":"康复训练场地","bbox":[594,480,614,142]}
+{"kind":"notes","id":"nt/gnmp4jqx","slide":7,"text":"这页说明项目不只是一个 App。校内动作捕捉、表面肌电、康复设备和训练场地，为评估与干预提供真实承接条件。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第7-9页\n- build/ppt-final-20260816/assets/pdf/p08_img01.jpg\n- build/ppt-final-20260816/assets/pdf/p08_img03.jpg\n- build/ppt-final-20260816/assets/pdf/p08_img07.jpg\n- build/ppt-final-20260816/assets/pdf/p09_img02.jpg"}
+{"kind":"slide","id":"sl/fu1gfa1s","slide":8,"title":"08","textShapes":14}
+{"kind":"textbox","id":"sh/elkf2pg7","slide":8,"name":"page-marker-126","text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[72,62,56,42]}
+{"kind":"textbox","id":"sh/18byd4zy","slide":8,"name":"slide-title-127","text":"合作牌匾与实践活动，构成试点启动的信任基础","textPreview":"合作牌匾与实践活动，构成试点启动的信任基础","textChars":21,"textLines":1,"bbox":[144,60,1036,72]}
+{"kind":"shape","id":"sh/g72x4zyd","slide":8,"name":"title-accent-128","bbox":[144,142,154,0]}
+{"kind":"textbox","id":"sh/ri9g7uhw","slide":8,"name":"page-number-129","text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/o7ydoret","slide":8,"name":"text-130","text":"既有合作与实践基础","textPreview":"既有合作与实践基础","textChars":9,"textLines":1,"bbox":[614,464,320,34]}
+{"kind":"textbox","id":"sh/98rehwve","slide":8,"name":"metric-value-131","text":"4000+","textPreview":"4000+","textChars":5,"textLines":1,"bbox":[614,510,180,60]}
+{"kind":"textbox","id":"sh/m5gvmhwn","slide":8,"name":"metric-label-132","text":"累计服务人次","textPreview":"累计服务人次","textChars":6,"textLines":1,"bbox":[614,570,180,32]}
+{"kind":"textbox","id":"sh/n6pwfmd8","slide":8,"name":"metric-qualifier-133","text":"申报书表述","textPreview":"申报书表述","textChars":5,"textLines":1,"bbox":[614,604,180,48]}
+{"kind":"textbox","id":"sh/0jydkreh","slide":8,"name":"metric-value-134","text":"100+","textPreview":"100+","textChars":4,"textLines":1,"bbox":[820,510,180,60]}
+{"kind":"textbox","id":"sh/1k7edwv2","slide":8,"name":"metric-label-135","text":"累计培训人次","textPreview":"累计培训人次","textChars":6,"textLines":1,"bbox":[820,570,180,32]}
+{"kind":"textbox","id":"sh/ehgvihwr","slide":8,"name":"metric-qualifier-136","text":"申报书表述","textPreview":"申报书表述","textChars":5,"textLines":1,"bbox":[820,604,180,48]}
+{"kind":"textbox","id":"sh/zipwbmdc","slide":8,"name":"metric-value-137","text":"30","textPreview":"30","textChars":2,"textLines":1,"bbox":[1026,510,170,60]}
+{"kind":"textbox","id":"sh/kfixwbe1","slide":8,"name":"metric-label-138","text":"带动就业人次","textPreview":"带动就业人次","textChars":6,"textLines":1,"bbox":[1026,570,170,32]}
+{"kind":"textbox","id":"sh/lgbepgvm","slide":8,"name":"metric-qualifier-139","text":"申报书表述","textPreview":"申报书表述","textChars":5,"textLines":1,"bbox":[1026,604,170,48]}
+{"kind":"textbox","id":"sh/tw7e9gnq","slide":8,"name":"text-140","text":"以上为合作与实践基础，不等同于 App 上线后的经营业绩。","textPreview":"以上为合作与实践基础，不等同于 App 上线后的经营业绩。","textChars":29,"textLines":1,"bbox":[614,652,594,24]}
+{"kind":"image","id":"im/z2h036hs","slide":8,"name":"","geometry":"roundRect","alt":"体育学院运动康复中心牌匾","bbox":[72,182,250,180]}
+{"kind":"image","id":"im/03ahwbyd","slide":8,"name":"","geometry":"roundRect","alt":"科学健身科普基地牌匾","bbox":[338,182,250,180]}
+{"kind":"image","id":"im/loji5gzi","slide":8,"name":"","geometry":"roundRect","alt":"街道社区共建牌匾","bbox":[72,378,250,180]}
+{"kind":"image","id":"im/ixcj6lgb","slide":8,"name":"","geometry":"roundRect","alt":"校企合作单位牌匾","bbox":[338,378,250,180]}
+{"kind":"image","id":"im/jyl0fqxw","slide":8,"name":"","geometry":"roundRect","alt":"社区康复公益实践活动","bbox":[614,182,594,260]}
+{"kind":"notes","id":"nt/fu1gfa1s","slide":8,"text":"重点不是放大数字，而是证明团队已有合作场景、服务经验和组织能力。三项数据均按申报书原文作为既有基础表述，不作为 App 经营成果。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第18-19页\n- build/ppt-final-20260816/assets/pdf/p18_img02.jpg 至 p18_img05.jpg\n- build/ppt-final-20260816/assets/pdf/p19_img03.jpg"}
+{"kind":"slide","id":"sl/udsvah03","slide":9,"title":"元动力以连续服务和校园可达性形成错位竞争","textShapes":4}
+{"kind":"shape","id":"sh/eponml43","slide":9,"name":"title-spine-141","bbox":[72,60,10,68]}
+{"kind":"textbox","id":"sh/1cfmhgne","slide":9,"name":"slide-title-142","text":"元动力以连续服务和校园可达性形成错位竞争","textPreview":"元动力以连续服务和校园可达性形成错位竞争","textChars":20,"textLines":1,"bbox":[104,60,1054,72]}
+{"kind":"textbox","id":"sh/0b65obm9","slide":9,"name":"page-marker-143","text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1154,68,54,32]}
+{"kind":"textbox","id":"sh/nex4jq5k","slide":9,"name":"page-number-144","text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/9gzml0nq","slide":9,"name":"rect-145","bbox":[72,558,1136,66]}
+{"kind":"textbox","id":"sh/ofq5svm5","slide":9,"name":"text-146","text":"定位不是“比医院更专业”，而是让专业康复在校园与社区更易获得、更易坚持。","textPreview":"定位不是“比医院更专业”，而是让专业康复在校园与社区更易获得、更易坚持。","textChars":36,"textLines":1,"bbox":[96,574,1088,36]}
+{"kind":"table","id":"tb/f6lgj6p8","slide":9,"name":"","rows":6,"cols":5,"preview":"比较维度 | 医院康复科 | 商业健身房 | 专业康复中心 | 元动力","bbox":[72,190,1136,340]}
+{"kind":"notes","id":"nt/udsvah03","slide":9,"text":"把竞争比较落到用户决策维度。元动力不争夺高复杂医疗康复，而是在校园和社区提供可达、连续、价格友好的日常服务，同时建立转介边界。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第10-12页\n- 本部＋38＋汤婷婷pdf.pdf，第18页竞争分析表"}
+{"kind":"slide","id":"sl/m90b6t0r","slide":10,"title":"五类收入共同支撑“低门槛获客、专业服务变现”","textShapes":25}
+{"kind":"textbox","id":"sh/q9sn69kb","slide":10,"name":"slide-title-147","text":"五类收入共同支撑“低门槛获客、专业服务变现”","textPreview":"五类收入共同支撑“低门槛获客、专业服务变现”","textChars":22,"textLines":1,"bbox":[72,60,1050,72]}
+{"kind":"shape","id":"sh/xc3mho32","slide":10,"name":"title-accent-148","bbox":[72,142,132,0]}
+{"kind":"textbox","id":"sh/cbu58j2h","slide":10,"name":"page-marker-149","text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1148,62,60,32]}
+{"kind":"textbox","id":"sh/zelojyl8","slide":10,"name":"page-number-150","text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/ydcnatkn","slide":10,"name":"text-151","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[72,188,70,38]}
+{"kind":"textbox","id":"sh/l036l83y","slide":10,"name":"text-152","text":"预约服务","textPreview":"预约服务","textChars":4,"textLines":1,"bbox":[72,238,390,66]}
+{"kind":"textbox","id":"sh/kzu5c32t","slide":10,"name":"text-153","text":"评估、理疗与功能训练","textPreview":"评估、理疗与功能训练","textChars":10,"textLines":1,"bbox":[76,316,360,36]}
+{"kind":"textbox","id":"sh/725onyl4","slide":10,"name":"text-154","text":"试点期核心现金流","textPreview":"试点期核心现金流","textChars":8,"textLines":1,"bbox":[76,362,300,32]}
+{"kind":"shape","id":"sh/m1cnetkj","slide":10,"name":"line-155","bbox":[76,416,370,0]}
+{"kind":"textbox","id":"sh/s7yt4b21","slide":10,"name":"text-156","text":"先用专业服务验证真实需求，\n再由持续跟踪带动复购与会员转化。","textPreview":"先用专业服务验证真实需求， | 再由持续跟踪带动复购与会员转化。","textChars":30,"textLines":2,"bbox":[76,444,418,88]}
+{"kind":"textbox","id":"sh/d87uxg3m","slide":10,"name":"text-157","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[554,186,48,28]}
+{"kind":"shape","id":"sh/q5gb21kb","slide":10,"name":"line-158","bbox":[612,200,68,0]}
+{"kind":"textbox","id":"sh/r6pcv6lw","slide":10,"name":"text-159","text":"课程与会员","textPreview":"课程与会员","textChars":5,"textLines":1,"bbox":[696,184,248,34]}
+{"kind":"textbox","id":"sh/0bit8b2d","slide":10,"name":"text-160","text":"提高复购与连续性","textPreview":"提高复购与连续性","textChars":8,"textLines":1,"bbox":[696,224,300,28]}
+{"kind":"textbox","id":"sh/1cru1g3y","slide":10,"name":"text-161","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[746,282,48,28]}
+{"kind":"shape","id":"sh/e9gb61k7","slide":10,"name":"line-162","bbox":[804,296,68,0]}
+{"kind":"textbox","id":"sh/fapcz6ls","slide":10,"name":"text-163","text":"辅具租售","textPreview":"辅具租售","textChars":4,"textLines":1,"bbox":[888,280,248,34]}
+{"kind":"textbox","id":"sh/ozitcv29","slide":10,"name":"text-164","text":"配合居家康复指导","textPreview":"配合居家康复指导","textChars":8,"textLines":1,"bbox":[888,320,300,28]}
+{"kind":"textbox","id":"sh/p0ru503u","slide":10,"name":"text-165","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[554,386,48,28]}
+{"kind":"shape","id":"sh/xwnupgvy","slide":10,"name":"line-166","bbox":[612,400,68,0]}
+{"kind":"textbox","id":"sh/wvetgbud","slide":10,"name":"text-167","text":"企业合作","textPreview":"企业合作","textChars":4,"textLines":1,"bbox":[696,384,248,34]}
+{"kind":"textbox","id":"sh/bu5cnqd8","slide":10,"name":"text-168","text":"赛事防护与健康服务","textPreview":"赛事防护与健康服务","textChars":9,"textLines":1,"bbox":[696,424,300,28]}
+{"kind":"textbox","id":"sh/atwbelcn","slide":10,"name":"text-169","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[824,486,48,28]}
+{"kind":"shape","id":"sh/lk7ut0va","slide":10,"name":"line-170","bbox":[882,500,68,0]}
+{"kind":"textbox","id":"sh/kjytkvup","slide":10,"name":"text-171","text":"授权与培训","textPreview":"授权与培训","textChars":5,"textLines":1,"bbox":[966,484,248,34]}
+{"kind":"textbox","id":"sh/jypcrqd4","slide":10,"name":"text-172","text":"成熟阶段输出流程与模式","textPreview":"成熟阶段输出流程与模式","textChars":11,"textLines":1,"bbox":[966,524,300,28]}
+{"kind":"textbox","id":"sh/yxgbilcj","slide":10,"name":"text-173","text":"公益触达","textPreview":"公益触达","textChars":4,"textLines":1,"bbox":[72,606,130,28]}
+{"kind":"shape","id":"sh/1o3ahwvq","slide":10,"name":"line-174","bbox":[214,621,146,0]}
+{"kind":"textbox","id":"sh/0nut8rul","slide":10,"name":"text-175","text":"低价评估","textPreview":"低价评估","textChars":4,"textLines":1,"bbox":[376,606,130,28]}
+{"kind":"shape","id":"sh/q9srixs3","slide":10,"name":"line-176","bbox":[518,621,146,0]}
+{"kind":"textbox","id":"sh/ru18r2to","slide":10,"name":"text-177","text":"专业服务","textPreview":"专业服务","textChars":4,"textLines":1,"bbox":[680,606,130,28]}
+{"kind":"shape","id":"sh/cva9k7a9","slide":10,"name":"line-178","bbox":[822,621,146,0]}
+{"kind":"textbox","id":"sh/dwjqtcbu","slide":10,"name":"text-179","text":"持续复购与合作","textPreview":"持续复购与合作","textChars":7,"textLines":1,"bbox":[984,606,194,28]}
+{"kind":"textbox","id":"sh/exsrmhsf","slide":10,"name":"text-180","text":"授权和跨区域复制不在试点期提前透支。","textPreview":"授权和跨区域复制不在试点期提前透支。","textChars":18,"textLines":1,"bbox":[72,654,750,24]}
+{"kind":"notes","id":"nt/m90b6t0r","slide":10,"text":"收入结构不是要求五项同时成熟。试点阶段优先预约服务、课程和辅具，验证需求与复购；企业合作和授权在服务流程成熟后再扩展。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第12-17页\n- 22元动力运动康复智能平台开发赋能运动康复实践汤婷婷.pptx，第5页"}
+{"kind":"slide","id":"sl/jetc3ut0","slide":11,"title":"11","textShapes":16}
+{"kind":"textbox","id":"sh/a90z21on","slide":11,"name":"page-marker-181","text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[72,48,90,60]}
+{"kind":"textbox","id":"sh/xcryxg7y","slide":11,"name":"slide-title-182","text":"先跑通校园单点，再把服务模型复制到社区与高校","textPreview":"先跑通校园单点，再把服务模型复制到社区与高校","textChars":22,"textLines":1,"bbox":[174,64,1004,68]}
+{"kind":"textbox","id":"sh/wbih4b6d","slide":11,"name":"page-number-183","text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/n69grmpw","slide":11,"name":"line-184","bbox":[156,336,926,0]}
+{"kind":"shape","id":"sh/250zy18b","slide":11,"name":"timeline-node-185","bbox":[152,310,52,52]}
+{"kind":"textbox","id":"sh/98rytw72","slide":11,"name":"text-186","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[152,321,52,30]}
+{"kind":"textbox","id":"sh/o7ih0r6h","slide":11,"name":"text-187","text":"校园试点","textPreview":"校园试点","textChars":4,"textLines":1,"bbox":[72,190,212,42]}
+{"kind":"textbox","id":"sh/72t03qp0","slide":11,"name":"text-188","text":"招募种子用户\n开放评估与预约\n建立服务台账","textPreview":"招募种子用户 | 开放评估与预约 | 建立服务台账","textChars":21,"textLines":3,"bbox":[72,394,212,108]}
+{"kind":"shape","id":"sh/61kzalof","slide":11,"name":"timeline-node-189","bbox":[442,310,52,52]}
+{"kind":"textbox","id":"sh/ofqtgnyt","slide":11,"name":"text-190","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[442,321,52,30]}
+{"kind":"textbox","id":"sh/9gza9sze","slide":11,"name":"text-191","text":"平台完善","textPreview":"平台完善","textChars":4,"textLines":1,"bbox":[362,190,212,42]}
+{"kind":"textbox","id":"sh/mdobedg3","slide":11,"name":"text-192","text":"真实账号与后端\n隐私和运营监控\n迭代康复内容","textPreview":"真实账号与后端 | 隐私和运营监控 | 迭代康复内容","textChars":22,"textLines":3,"bbox":[362,394,212,108]}
+{"kind":"shape","id":"sh/nehs7iho","slide":11,"name":"timeline-node-193","bbox":[732,310,52,52]}
+{"kind":"textbox","id":"sh/0b6tc3yx","slide":11,"name":"text-194","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[732,321,52,30]}
+{"kind":"textbox","id":"sh/1cfa58zi","slide":11,"name":"text-195","text":"社区拓展","textPreview":"社区拓展","textChars":4,"textLines":1,"bbox":[652,190,212,42]}
+{"kind":"textbox","id":"sh/epobatgr","slide":11,"name":"text-196","text":"公开课与义诊\n跑团/赛事合作\n验证家庭场景","textPreview":"公开课与义诊 | 跑团/赛事合作 | 验证家庭场景","textChars":21,"textLines":3,"bbox":[652,394,212,108]}
+{"kind":"shape","id":"sh/zaxs3yhc","slide":11,"name":"timeline-node-197","bbox":[1022,310,52,52]}
+{"kind":"textbox","id":"sh/cn6t83y1","slide":11,"name":"text-198","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1022,321,52,30]}
+{"kind":"textbox","id":"sh/dofa18z6","slide":11,"name":"text-199","text":"模式复制","textPreview":"模式复制","textChars":4,"textLines":1,"bbox":[942,190,212,42]}
+{"kind":"textbox","id":"sh/tsnip0ny","slide":11,"name":"text-200","text":"形成标准 SOP\n输出高校合作包\n评估授权路径","textPreview":"形成标准 SOP | 输出高校合作包 | 评估授权路径","textChars":23,"textLines":3,"bbox":[942,394,212,108]}
+{"kind":"shape","id":"sh/87ehgv6d","slide":11,"name":"rect-201","bbox":[72,560,1094,64]}
+{"kind":"textbox","id":"sh/7650nq5s","slide":11,"name":"text-202","text":"每一阶段只回答一个问题：有人用 → 能稳定 → 可拓展 → 可复制。","textPreview":"每一阶段只回答一个问题：有人用 → 能稳定 → 可拓展 → 可复制。","textChars":34,"textLines":1,"bbox":[96,576,1046,36]}
+{"kind":"notes","id":"nt/jetc3ut0","slide":11,"text":"落地不追求一步到位。先在校园验证用户、服务流程和留存，再完成生产化基础，然后拓展社区，最终形成高校可复制的运营包。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第20-25、29-31页"}
+{"kind":"slide","id":"sl/8f2psfyx","slide":12,"title":"体育、计算机、运营与财务形成互补团队","textShapes":18}
+{"kind":"textbox","id":"sh/edk3ed4j","slide":12,"name":"slide-title-203","text":"体育、计算机、运营与财务形成互补团队","textPreview":"体育、计算机、运营与财务形成互补团队","textChars":18,"textLines":1,"bbox":[72,60,1050,72]}
+{"kind":"shape","id":"sh/1gbm9s3a","slide":12,"name":"title-accent-204","bbox":[72,142,132,0]}
+{"kind":"textbox","id":"sh/0f2lgnmp","slide":12,"name":"page-marker-205","text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1148,62,60,32]}
+{"kind":"textbox","id":"sh/ra943il8","slide":12,"name":"page-number-206","text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/dcbm583y","slide":12,"name":"line-207","bbox":[72,530,258,0]}
+{"kind":"textbox","id":"sh/sb2lcnmd","slide":12,"name":"text-208","text":"汤婷婷","textPreview":"汤婷婷","textChars":3,"textLines":1,"bbox":[366,190,240,46]}
+{"kind":"textbox","id":"sh/b6d4f2lc","slide":12,"name":"text-209","text":"项目负责人 / 运动康复","textPreview":"项目负责人 / 运动康复","textChars":12,"textLines":1,"bbox":[366,244,310,32]}
+{"kind":"textbox","id":"sh/a543mx4r","slide":12,"name":"text-210","text":"统筹专业服务、产品方向与项目推进，\n把运动康复方法转化为可执行的服务流程。","textPreview":"统筹专业服务、产品方向与项目推进， | 把运动康复方法转化为可执行的服务流程。","textChars":37,"textLines":2,"bbox":[366,300,344,100]}
+{"kind":"textbox","id":"sh/wvupgz6t","slide":12,"name":"text-211","text":"专业服务","textPreview":"专业服务","textChars":4,"textLines":1,"bbox":[366,444,108,28]}
+{"kind":"shape","id":"sh/xw3q94ne","slide":12,"name":"line-212","bbox":[486,458,90,0]}
+{"kind":"textbox","id":"sh/atc7epon","slide":12,"name":"text-213","text":"产品实现","textPreview":"产品实现","textChars":4,"textLines":1,"bbox":[588,444,108,28]}
+{"kind":"shape","id":"sh/orapcf6h","slide":12,"name":"line-214","bbox":[744,318,126,0]}
+{"kind":"textbox","id":"sh/9sj65kn2","slide":12,"name":"text-215","text":"李文正","textPreview":"李文正","textChars":3,"textLines":1,"bbox":[744,332,126,30]}
+{"kind":"textbox","id":"sh/mps7a5or","slide":12,"name":"text-216","text":"技术开发 / 数据分析","textPreview":"技术开发 / 数据分析","textChars":11,"textLines":1,"bbox":[726,366,162,44]}
+{"kind":"shape","id":"sh/0nap8f6l","slide":12,"name":"line-217","bbox":[960,354,126,0]}
+{"kind":"textbox","id":"sh/1oj61kn6","slide":12,"name":"text-218","text":"罗文志","textPreview":"罗文志","textChars":3,"textLines":1,"bbox":[960,368,126,30]}
+{"kind":"textbox","id":"sh/hkbm5wzu","slide":12,"name":"text-219","text":"技术开发 / 运营管理","textPreview":"技术开发 / 运营管理","textChars":11,"textLines":1,"bbox":[942,402,162,44]}
+{"kind":"shape","id":"sh/fit436ho","slide":12,"name":"line-220","bbox":[708,542,126,0]}
+{"kind":"textbox","id":"sh/uh0na1g3","slide":12,"name":"text-221","text":"曾益之","textPreview":"曾益之","textChars":3,"textLines":1,"bbox":[708,556,126,30]}
+{"kind":"textbox","id":"sh/tgrm1wzy","slide":12,"name":"text-222","text":"技术维护 / 市场推广","textPreview":"技术维护 / 市场推广","textChars":11,"textLines":1,"bbox":[690,590,162,44]}
+{"kind":"shape","id":"sh/7u94zmhs","slide":12,"name":"line-223","bbox":[942,570,126,0]}
+{"kind":"textbox","id":"sh/6t0n6hg7","slide":12,"name":"text-224","text":"王天乐","textPreview":"王天乐","textChars":3,"textLines":1,"bbox":[942,584,126,30]}
+{"kind":"textbox","id":"sh/dcv6dgz2","slide":12,"name":"text-225","text":"财务管理 / 合规风控","textPreview":"财务管理 / 合规风控","textChars":11,"textLines":1,"bbox":[924,618,162,44]}
+{"kind":"shape","id":"sh/cbm5kbyh","slide":12,"name":"line-226","bbox":[72,610,1094,0]}
+{"kind":"textbox","id":"sh/alwbitsn","slide":12,"name":"text-227","text":"黄丹｜体育与健康研究、项目方法指导","textPreview":"黄丹｜体育与健康研究、项目方法指导","textChars":17,"textLines":1,"bbox":[72,632,492,28]}
+{"kind":"textbox","id":"sh/bm5sryt8","slide":12,"name":"text-228","text":"蒋懿｜行业资源、运营与市场拓展","textPreview":"蒋懿｜行业资源、运营与市场拓展","textChars":15,"textLines":1,"bbox":[650,632,516,28]}
+{"kind":"image","id":"im/721szuh0","slide":12,"name":"","geometry":"roundRect","alt":"汤婷婷","bbox":[72,184,258,326]}
+{"kind":"image","id":"im/srmp0vmd","slide":12,"name":"","geometry":"roundRect","alt":"李文正","bbox":[744,178,126,126]}
+{"kind":"image","id":"im/0vmp4vm9","slide":12,"name":"","geometry":"roundRect","alt":"罗文志","bbox":[960,214,126,126]}
+{"kind":"image","id":"im/zuhs7e58","slide":12,"name":"","geometry":"roundRect","alt":"曾益之","bbox":[708,402,126,126]}
+{"kind":"image","id":"im/bqhs3u5w","slide":12,"name":"","geometry":"roundRect","alt":"王天乐","bbox":[942,430,126,126]}
+{"kind":"notes","id":"nt/8f2psfyx","slide":12,"text":"快速介绍角色互补，不展开个人简历。汤婷婷统筹专业与项目，三名计算机成员负责技术与维护，王天乐负责财务合规，导师分别补足学术与行业资源。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第5、21、26-28页\n- build/ppt-final-20260816/assets/pdf/p26_img02.jpg、p26_img03.jpg、p27_img01.jpg、p27_img02.png、p27_img03.jpg"}
+{"kind":"slide","id":"sl/hgzapcr6","slide":13,"title":"13","textShapes":19}
+{"kind":"textbox","id":"sh/dsr6t8bu","slide":13,"name":"page-marker-229","text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[72,62,56,42]}
+{"kind":"textbox","id":"sh/q50nydsj","slide":13,"name":"slide-title-230","text":"1.5 万元启动预算，优先投向开发测试与线下服务","textPreview":"1.5 万元启动预算，优先投向开发测试与线下服务","textChars":24,"textLines":1,"bbox":[144,60,1036,72]}
+{"kind":"shape","id":"sh/bq9orito","slide":13,"name":"title-accent-231","bbox":[144,142,154,0]}
+{"kind":"textbox","id":"sh/o3i5w3ad","slide":13,"name":"page-number-232","text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/p4r6p8by","slide":13,"name":"text-233","text":"¥15,000","textPreview":"¥15,000","textChars":7,"textLines":1,"bbox":[72,182,300,64]}
+{"kind":"textbox","id":"sh/21gnuts7","slide":13,"name":"text-234","text":"启动资金总额（按来源金额重新核算）","textPreview":"启动资金总额（按来源金额重新核算）","textChars":17,"textLines":1,"bbox":[72,246,390,32]}
+{"kind":"textbox","id":"sh/gzy5s3a1","slide":13,"name":"text-235","text":"资金来源","textPreview":"资金来源","textChars":4,"textLines":1,"bbox":[72,324,180,34]}
+{"kind":"textbox","id":"sh/1076lobm","slide":13,"name":"text-236","text":"团队自筹","textPreview":"团队自筹","textChars":4,"textLines":1,"bbox":[72,372,150,26]}
+{"kind":"textbox","id":"sh/hcfy9k3u","slide":13,"name":"text-237","text":"¥2,500","textPreview":"¥2,500","textChars":6,"textLines":1,"bbox":[228,372,110,26]}
+{"kind":"textbox","id":"sh/gb6x0zm9","slide":13,"name":"text-238","text":"16.7%","textPreview":"16.7%","textChars":5,"textLines":1,"bbox":[348,372,62,26]}
+{"kind":"textbox","id":"sh/vaxg7ulo","slide":13,"name":"text-239","text":"学校资助","textPreview":"学校资助","textChars":4,"textLines":1,"bbox":[72,422,150,26]}
+{"kind":"textbox","id":"sh/u9ofyp43","slide":13,"name":"text-240","text":"¥4,500","textPreview":"¥4,500","textChars":6,"textLines":1,"bbox":[228,422,110,26]}
+{"kind":"textbox","id":"sh/t8fy5k3i","slide":13,"name":"text-241","text":"30.0%","textPreview":"30.0%","textChars":5,"textLines":1,"bbox":[348,422,62,26]}
+{"kind":"textbox","id":"sh/876xwfmx","slide":13,"name":"text-242","text":"贷款/补贴","textPreview":"贷款/补贴","textChars":5,"textLines":1,"bbox":[72,472,150,26]}
+{"kind":"textbox","id":"sh/7mdg3als","slide":13,"name":"text-243","text":"¥3,000","textPreview":"¥3,000","textChars":6,"textLines":1,"bbox":[228,472,110,26]}
+{"kind":"textbox","id":"sh/6l4fu547","slide":13,"name":"text-244","text":"20.0%","textPreview":"20.0%","textChars":5,"textLines":1,"bbox":[348,472,62,26]}
+{"kind":"textbox","id":"sh/lkvy103m","slide":13,"name":"text-245","text":"校企合作","textPreview":"校企合作","textChars":4,"textLines":1,"bbox":[72,522,150,26]}
+{"kind":"textbox","id":"sh/kjmxsfm1","slide":13,"name":"text-246","text":"¥5,000","textPreview":"¥5,000","textChars":6,"textLines":1,"bbox":[228,522,110,26]}
+{"kind":"textbox","id":"sh/cnqh8fux","slide":13,"name":"text-247","text":"33.3%","textPreview":"33.3%","textChars":5,"textLines":1,"bbox":[348,522,62,26]}
+{"kind":"shape","id":"sh/xozyhkbi","slide":13,"name":"rect-248","bbox":[72,596,1136,48]}
+{"kind":"textbox","id":"sh/q18f65cr","slide":13,"name":"text-249","text":"预算原则：先保证原型生产化和服务能力，再投入推广；完整明细见附录。","textPreview":"预算原则：先保证原型生产化和服务能力，再投入推广；完整明细见附录。","textChars":33,"textLines":1,"bbox":[94,607,1092,28]}
+{"kind":"chart","id":"ch/va9cby1k","slide":13,"name":"","chartType":"bar","bbox":[430,184,778,360]}
+{"kind":"notes","id":"nt/hgzapcr6","slide":13,"text":"申报书资金来源表存在合计和占比错位。本页按四项金额重新核算为 1.5 万元，并把最大投入放在辅具线下耗材和平台开发测试。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第29-31页\n- 计算：2500 + 4500 + 3000 + 5000 = 15000 元"}
+{"kind":"slide","id":"sl/6lsnupw7","slide":14,"title":"财务规划显示增长，试点仍以模式验证为先","textShapes":12}
+{"kind":"shape","id":"sh/a9gvid8v","slide":14,"name":"title-spine-250","bbox":[72,60,10,68]}
+{"kind":"textbox","id":"sh/xc7eds76","slide":14,"name":"slide-title-251","text":"财务规划显示增长，试点仍以模式验证为先","textPreview":"财务规划显示增长，试点仍以模式验证为先","textChars":19,"textLines":1,"bbox":[104,60,1054,72]}
+{"kind":"textbox","id":"sh/wbydknq1","slide":14,"name":"page-marker-252","text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1154,68,54,32]}
+{"kind":"textbox","id":"sh/jepwf2pc","slide":14,"name":"page-number-253","text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/idgvmx8r","slide":14,"name":"status-bg-254","bbox":[878,36,298,32]}
+{"kind":"textbox","id":"sh/5grehs7i","slide":14,"name":"status-text-255","text":"申报规划值 · 非实际经营数据","textPreview":"申报规划值 · 非实际经营数据","textChars":15,"textLines":1,"bbox":[878,40,298,24]}
+{"kind":"textbox","id":"sh/zi5c3y98","slide":14,"name":"metric-value-256","text":"160k","textPreview":"160k","textChars":4,"textLines":1,"bbox":[966,208,200,60]}
+{"kind":"textbox","id":"sh/ehwvat8n","slide":14,"name":"metric-label-257","text":"第 5 年收入","textPreview":"第 5 年收入","textChars":7,"textLines":1,"bbox":[966,268,200,32]}
+{"kind":"textbox","id":"sh/c3e1gjyd","slide":14,"name":"metric-qualifier-258","text":"人民币元，规划值","textPreview":"人民币元，规划值","textChars":8,"textLines":1,"bbox":[966,302,200,48]}
+{"kind":"textbox","id":"sh/x4ni9ofy","slide":14,"name":"metric-value-259","text":"50.15k","textPreview":"50.15k","textChars":6,"textLines":1,"bbox":[966,356,210,60]}
+{"kind":"textbox","id":"sh/a1wze9g7","slide":14,"name":"metric-label-260","text":"第 5 年净利润","textPreview":"第 5 年净利润","textChars":8,"textLines":1,"bbox":[966,416,210,32]}
+{"kind":"textbox","id":"sh/b2507exs","slide":14,"name":"metric-qualifier-261","text":"人民币元，规划值","textPreview":"人民币元，规划值","textChars":8,"textLines":1,"bbox":[966,450,210,48]}
+{"kind":"textbox","id":"sh/kre1k3y9","slide":14,"name":"text-262","text":"增长依赖服务收费、企业合作与模式复制逐步成熟。","textPreview":"增长依赖服务收费、企业合作与模式复制逐步成熟。","textChars":23,"textLines":1,"bbox":[966,516,210,72]}
+{"kind":"shape","id":"sh/ls7idofu","slide":14,"name":"rect-263","bbox":[72,596,1136,48]}
+{"kind":"textbox","id":"sh/y5wjitgj","slide":14,"name":"text-264","text":"答辩重点：预测用于检验商业可行性，不替代真实试点数据。","textPreview":"答辩重点：预测用于检验商业可行性，不替代真实试点数据。","textChars":27,"textLines":1,"bbox":[94,607,1092,28]}
+{"kind":"chart","id":"ch/wnihk3uh","slide":14,"name":"","chartType":"line","bbox":[72,184,850,380]}
+{"kind":"notes","id":"nt/6lsnupw7","slide":14,"text":"统一采用申报书五年利润表口径。强调这些数字是规划情景，真正需要通过校园试点验证客单价、复购率、服务成本和合作收入。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第35-36页，表9-11"}
+{"kind":"slide","id":"sl/vaxsvy10","slide":15,"title":"把风险前置为服务边界与运营机制","textShapes":19}
+{"kind":"textbox","id":"sh/ihw3mlkv","slide":15,"name":"slide-title-265","text":"把风险前置为服务边界与运营机制","textPreview":"把风险前置为服务边界与运营机制","textChars":15,"textLines":1,"bbox":[72,60,1050,72]}
+{"kind":"shape","id":"sh/547mhg3m","slide":15,"name":"title-accent-266","bbox":[72,142,132,0]}
+{"kind":"textbox","id":"sh/k3y5ov21","slide":15,"name":"page-marker-267","text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1148,62,60,32]}
+{"kind":"textbox","id":"sh/76p4jqls","slide":15,"name":"page-number-268","text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/65gnqlk7","slide":15,"name":"text-269","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[72,190,48,30]}
+{"kind":"textbox","id":"sh/t87ml0ji","slide":15,"name":"text-270","text":"医疗边界","textPreview":"医疗边界","textChars":4,"textLines":1,"bbox":[138,186,190,36]}
+{"kind":"shape","id":"sh/s7y5sv2x","slide":15,"name":"line-271","bbox":[348,204,90,0]}
+{"kind":"textbox","id":"sh/na5476l8","slide":15,"name":"text-272","text":"不做诊断替代；设置筛查、禁忌与转介规则","textPreview":"不做诊断替代；设置筛查、禁忌与转介规则","textChars":19,"textLines":1,"bbox":[470,186,690,54]}
+{"kind":"textbox","id":"sh/m9c3e1kn","slide":15,"name":"text-273","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[72,272,48,30]}
+{"kind":"textbox","id":"sh/wrm9kvep","slide":15,"name":"text-274","text":"隐私安全","textPreview":"隐私安全","textChars":4,"textLines":1,"bbox":[138,268,190,36]}
+{"kind":"shape","id":"sh/hsvat0fa","slide":15,"name":"line-275","bbox":[348,286,90,0]}
+{"kind":"textbox","id":"sh/upkrilwj","slide":15,"name":"text-276","text":"最小化采集；授权、加密、分权、备份和审计","textPreview":"最小化采集；授权、加密、分权、备份和审计","textChars":20,"textLines":1,"bbox":[470,268,690,54]}
+{"kind":"textbox","id":"sh/vqdsrqx4","slide":15,"name":"text-277","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[72,354,48,30]}
+{"kind":"textbox","id":"sh/4vm9ovel","slide":15,"name":"text-278","text":"AI 可靠性","textPreview":"AI 可靠性","textChars":6,"textLines":1,"bbox":[138,350,190,36]}
+{"kind":"shape","id":"sh/5wvax0f6","slide":15,"name":"line-279","bbox":[348,368,90,0]}
+{"kind":"textbox","id":"sh/it4rm5wv","slide":15,"name":"text-280","text":"先以辅助评估定位；模型验证后再扩大使用","textPreview":"先以辅助评估定位；模型验证后再扩大使用","textChars":19,"textLines":1,"bbox":[470,350,690,54]}
+{"kind":"textbox","id":"sh/judsvqxg","slide":15,"name":"text-281","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[72,436,48,30]}
+{"kind":"textbox","id":"sh/0z29cbyh","slide":15,"name":"text-282","text":"服务质量","textPreview":"服务质量","textChars":4,"textLines":1,"bbox":[138,432,190,36]}
+{"kind":"shape","id":"sh/l0bqlgf2","slide":15,"name":"line-283","bbox":[348,450,90,0]}
+{"kind":"textbox","id":"sh/1kjyt83e","slide":15,"name":"text-284","text":"康复师资质核验；统一 SOP、复评和用户回访","textPreview":"康复师资质核验；统一 SOP、复评和用户回访","textChars":22,"textLines":1,"bbox":[470,432,690,54]}
+{"kind":"textbox","id":"sh/gjax03m9","slide":15,"name":"text-285","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[72,518,48,30]}
+{"kind":"textbox","id":"sh/fi1grylo","slide":15,"name":"text-286","text":"资金与现金流","textPreview":"资金与现金流","textChars":6,"textLines":1,"bbox":[138,514,190,36]}
+{"kind":"shape","id":"sh/ehsfyt43","slide":15,"name":"line-287","bbox":[348,532,90,0]}
+{"kind":"textbox","id":"sh/p8jyx83q","slide":15,"name":"text-288","text":"分阶段采购；月度台账；先验证后扩张","textPreview":"分阶段采购；月度台账；先验证后扩张","textChars":17,"textLines":1,"bbox":[470,514,690,54]}
+{"kind":"shape","id":"sh/o7ah4nm5","slide":15,"name":"rect-289","bbox":[72,610,1090,40]}
+{"kind":"textbox","id":"sh/361gvilk","slide":15,"name":"text-290","text":"原则：轻症服务有边界，复杂问题可转介，所有过程可记录。","textPreview":"原则：轻症服务有边界，复杂问题可转介，所有过程可记录。","textChars":27,"textLines":1,"bbox":[94,618,1046,26]}
+{"kind":"notes","id":"nt/vaxsvy10","slide":15,"text":"这页体现团队对康复项目合规性的理解。重点说明转介机制、隐私保护、AI 辅助定位、服务 SOP 和资金台账五条防线。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第25-26、29、32-34页\n- Android 项目风险检查结论"}
+{"kind":"slide","id":"sl/gny5sjyp","slide":16,"title":"16","textShapes":21}
+{"kind":"textbox","id":"sh/7ytgz6pg","slide":16,"name":"page-marker-291","text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[72,48,90,60]}
+{"kind":"textbox","id":"sh/8z2h8bq1","slide":16,"name":"slide-title-292","text":"2026—2027：验证原型、运营试点、形成复制模型","textPreview":"2026—2027：验证原型、运营试点、形成复制模型","textChars":26,"textLines":1,"bbox":[174,64,1004,68]}
+{"kind":"textbox","id":"sh/9kby1g7m","slide":16,"name":"page-number-293","text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/ytkf2h8j","slide":16,"name":"line-294","bbox":[142,376,962,0]}
+{"kind":"shape","id":"sh/zutgvm94","slide":16,"name":"rect-295","bbox":[160,349,54,54]}
+{"kind":"textbox","id":"sh/kv2h4rqp","slide":16,"name":"text-296","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[160,361,54,30]}
+{"kind":"shape","id":"sh/lwbyxwra","slide":16,"name":"timeline-stem-297","bbox":[186,286,2,63]}
+{"kind":"textbox","id":"sh/ip4zel83","slide":16,"name":"text-298","text":"2026.05—07","textPreview":"2026.05—07","textChars":10,"textLines":1,"bbox":[72,174,230,30]}
+{"kind":"textbox","id":"sh/3qdg7qpo","slide":16,"name":"text-299","text":"原型验证","textPreview":"原型验证","textChars":4,"textLines":1,"bbox":[72,214,230,38]}
+{"kind":"textbox","id":"sh/fm1gzq5o","slide":16,"name":"text-300","text":"完成核心流程测试\n梳理服务边界与需求","textPreview":"完成核心流程测试 | 梳理服务边界与需求","textChars":18,"textLines":2,"bbox":[72,258,230,72]}
+{"kind":"shape","id":"sh/e1sf65o3","slide":16,"name":"rect-301","bbox":[450,349,54,54]}
+{"kind":"textbox","id":"sh/1ojy10ne","slide":16,"name":"text-302","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[450,361,54,30]}
+{"kind":"shape","id":"sh/gnax8v6t","slide":16,"name":"timeline-stem-303","bbox":[476,403,2,63]}
+{"kind":"textbox","id":"sh/nqlg3a5k","slide":16,"name":"text-304","text":"2026.08—10","textPreview":"2026.08—10","textChars":10,"textLines":1,"bbox":[362,438,230,30]}
+{"kind":"textbox","id":"sh/2pcfa5oz","slide":16,"name":"text-305","text":"校园试点","textPreview":"校园试点","textChars":4,"textLines":1,"bbox":[362,478,230,38]}
+{"kind":"textbox","id":"sh/ps3y5knq","slide":16,"name":"text-306","text":"招募种子用户\n开展评估、预约与回访","textPreview":"招募种子用户 | 开展评估、预约与回访","textChars":17,"textLines":2,"bbox":[362,526,230,72]}
+{"kind":"shape","id":"sh/oruhcf65","slide":16,"name":"rect-307","bbox":[740,349,54,54]}
+{"kind":"textbox","id":"sh/bulg7u5g","slide":16,"name":"text-308","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[740,361,54,30]}
+{"kind":"shape","id":"sh/atczepob","slide":16,"name":"timeline-stem-309","bbox":[766,286,2,63]}
+{"kind":"textbox","id":"sh/mpgj6t8j","slide":16,"name":"text-310","text":"2026.11—2027.01","textPreview":"2026.11—2027.01","textChars":15,"textLines":1,"bbox":[652,174,230,30]}
+{"kind":"textbox","id":"sh/7qp0zepo","slide":16,"name":"text-311","text":"平台完善","textPreview":"平台完善","textChars":4,"textLines":1,"bbox":[652,214,230,38]}
+{"kind":"textbox","id":"sh/8by18jq9","slide":16,"name":"text-312","text":"接入真实后端基础\n完善隐私、安全与内容","textPreview":"接入真实后端基础 | 完善隐私、安全与内容","textChars":19,"textLines":2,"bbox":[652,258,230,72]}
+{"kind":"shape","id":"sh/9c7i1o7u","slide":16,"name":"rect-313","bbox":[1030,349,54,54]}
+{"kind":"textbox","id":"sh/ylwj2987","slide":16,"name":"text-314","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1030,361,54,30]}
+{"kind":"shape","id":"sh/zm50veps","slide":16,"name":"timeline-stem-315","bbox":[1056,403,2,63]}
+{"kind":"textbox","id":"sh/kne14jqd","slide":16,"name":"text-316","text":"2027.02—05","textPreview":"2027.02—05","textChars":10,"textLines":1,"bbox":[942,438,230,30]}
+{"kind":"textbox","id":"sh/lo7ixo7y","slide":16,"name":"text-317","text":"复制模型","textPreview":"复制模型","textChars":4,"textLines":1,"bbox":[942,478,230,38]}
+{"kind":"textbox","id":"sh/ih0jedob","slide":16,"name":"text-318","text":"社区合作验证\n形成 SOP 与结题成果","textPreview":"社区合作验证 | 形成 SOP 与结题成果","textChars":19,"textLines":2,"bbox":[942,526,230,72]}
+{"kind":"textbox","id":"sh/ji9k7ypw","slide":16,"name":"text-319","text":"交付物","textPreview":"交付物","textChars":3,"textLines":1,"bbox":[72,624,100,28]}
+{"kind":"textbox","id":"sh/tcbmdcre","slide":16,"name":"text-320","text":"可运行原型  /  试点运营台账  /  服务 SOP  /  复制与结题模型","textPreview":"可运行原型  /  试点运营台账  /  服务 SOP  /  复制与结题模型","textChars":39,"textLines":1,"bbox":[186,620,930,32]}
+{"kind":"notes","id":"nt/gny5sjyp","slide":16,"text":"按项目周期拆成四个阶段，每个阶段都有清晰交付物。前半段以验证和试点为主，后半段完成生产化基础、社区验证和复制模型。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第1、3、20、29页"}
+{"kind":"slide","id":"sl/14bup87q","slide":17,"title":"元动力","textShapes":6}
+{"kind":"shape","id":"sh/1c7e50ni","slide":17,"name":"closing-overlay-321","bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/gbedwfmx","slide":17,"name":"text-322","text":"元动力","textPreview":"元动力","textChars":3,"textLines":1,"bbox":[72,74,350,64]}
+{"kind":"textbox","id":"sh/rm5czq50","slide":17,"name":"text-323","text":"让专业康复日常可达\n让恢复过程持续可跟踪","textPreview":"让专业康复日常可达 | 让恢复过程持续可跟踪","textChars":20,"textLines":2,"bbox":[72,174,880,150]}
+{"kind":"textbox","id":"sh/6lwvql4v","slide":17,"name":"text-324","text":"从校园试点出发，验证一套可复制的运动康复服务模型。","textPreview":"从校园试点出发，验证一套可复制的运动康复服务模型。","textChars":25,"textLines":1,"bbox":[76,352,830,42]}
+{"kind":"textbox","id":"sh/t8ne10n6","slide":17,"name":"text-325","text":"我们期待的支持","textPreview":"我们期待的支持","textChars":7,"textLines":1,"bbox":[76,476,220,34]}
+{"kind":"textbox","id":"sh/snedsvml","slide":17,"name":"text-326","text":"试点场景开放  ·  康复专家指导  ·  校企资源链接  ·  合规与技术支持","textPreview":"试点场景开放  ·  康复专家指导  ·  校企资源链接  ·  合规与技术支持","textChars":40,"textLines":1,"bbox":[76,526,1070,42]}
+{"kind":"shape","id":"sh/jilcvq54","slide":17,"name":"line-327","bbox":[76,594,1050,0]}
+{"kind":"textbox","id":"sh/ihcvml4j","slide":17,"name":"text-328","text":"谢谢各位评审老师","textPreview":"谢谢各位评审老师","textChars":8,"textLines":1,"bbox":[76,620,420,38]}
+{"kind":"image","id":"im/n6d43ip8","slide":17,"name":"","geometry":"rect","alt":"元动力运动康复团队合影","bbox":[0,0,1280,720]}
+{"kind":"notes","id":"nt/14bup87q","slide":17,"text":"回扣开场：项目要解决的是日常康复不可达、难坚持的问题。最后明确提出四类支持诉求，邀请评审帮助团队把校园试点做实。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第18-20、35页\n- build/ppt-final-20260816/assets/pdf/p19_img01.jpg"}
+{"kind":"slide","id":"sl/y5wne50z","slide":18,"title":"技术架构明确区分当前原型与生产化目标","textShapes":25}
+{"kind":"textbox","id":"sh/vqlkjuto","slide":18,"name":"slide-title-329","text":"技术架构明确区分当前原型与生产化目标","textPreview":"技术架构明确区分当前原型与生产化目标","textChars":18,"textLines":1,"bbox":[72,60,1050,72]}
+{"kind":"shape","id":"sh/wrelszu9","slide":18,"name":"title-accent-330","bbox":[72,142,132,0]}
+{"kind":"textbox","id":"sh/hsn2l4bu","slide":18,"name":"page-marker-331","text":"18","textPreview":"18","textChars":2,"textLines":1,"bbox":[1148,62,60,32]}
+{"kind":"textbox","id":"sh/itw3upcf","slide":18,"name":"page-number-332","text":"18","textPreview":"18","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/je5knut0","slide":18,"name":"text-333","text":"当前可验证链路","textPreview":"当前可验证链路","textChars":7,"textLines":1,"bbox":[72,182,420,38]}
+{"kind":"textbox","id":"sh/4felwzu5","slide":18,"name":"text-334","text":"生产化目标链路","textPreview":"生产化目标链路","textChars":7,"textLines":1,"bbox":[690,182,420,38]}
+{"kind":"textbox","id":"sh/5gnmp4bq","slide":18,"name":"text-335","text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[270,318,40,34]}
+{"kind":"shape","id":"sh/6hw3y9sb","slide":18,"name":"rect-336","bbox":[72,252,470,70]}
+{"kind":"textbox","id":"sh/rip4retw","slide":18,"name":"text-337","text":"Compose UI","textPreview":"Compose UI","textChars":10,"textLines":1,"bbox":[94,264,185,28]}
+{"kind":"textbox","id":"sh/fapkr6pw","slide":18,"name":"text-338","text":"评估 / 记录 / 打卡 / 预约","textPreview":"评估 / 记录 / 打卡 / 预约","textChars":17,"textLines":1,"bbox":[286,264,232,42]}
+{"kind":"textbox","id":"sh/upg3i18r","slide":18,"name":"text-339","text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[270,418,40,34]}
+{"kind":"shape","id":"sh/1cr2tg72","slide":18,"name":"rect-340","bbox":[72,352,470,70]}
+{"kind":"textbox","id":"sh/gbylkbqh","slide":18,"name":"text-341","text":"ViewModel / Repository","textPreview":"ViewModel / Repository","textChars":22,"textLines":1,"bbox":[94,364,185,28]}
+{"kind":"textbox","id":"sh/7mpknmp0","slide":18,"name":"text-342","text":"页面状态与业务流程","textPreview":"页面状态与业务流程","textChars":9,"textLines":1,"bbox":[286,364,232,42]}
+{"kind":"shape","id":"sh/6lg3e18f","slide":18,"name":"rect-343","bbox":[72,452,470,70]}
+{"kind":"textbox","id":"sh/to72pw76","slide":18,"name":"text-344","text":"本地 StateFlow / Mock","textPreview":"本地 StateFlow / Mock","textChars":19,"textLines":1,"bbox":[94,464,185,28]}
+{"kind":"textbox","id":"sh/snylgrql","slide":18,"name":"text-345","text":"演示数据与预约冲突回退","textPreview":"演示数据与预约冲突回退","textChars":11,"textLines":1,"bbox":[286,464,232,42]}
+{"kind":"textbox","id":"sh/bi94zqp4","slide":18,"name":"text-346","text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[900,298,40,30]}
+{"kind":"shape","id":"sh/qh03ql8j","slide":18,"name":"rect-347","bbox":[690,240,470,60]}
+{"kind":"textbox","id":"sh/md4nipsr","slide":18,"name":"text-348","text":"Android / 小程序","textPreview":"Android / 小程序","textChars":13,"textLines":1,"bbox":[712,250,180,26]}
+{"kind":"textbox","id":"sh/nedoru9c","slide":18,"name":"text-349","text":"统一用户触点","textPreview":"统一用户触点","textChars":6,"textLines":1,"bbox":[902,249,235,38]}
+{"kind":"textbox","id":"sh/8zm5kzax","slide":18,"name":"text-350","text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[900,386,40,30]}
+{"kind":"shape","id":"sh/90v6t4ri","slide":18,"name":"rect-351","bbox":[690,328,470,60]}
+{"kind":"textbox","id":"sh/a14nm9s3","slide":18,"name":"text-352","text":"API 与身份权限","textPreview":"API 与身份权限","textChars":9,"textLines":1,"bbox":[712,338,180,26]}
+{"kind":"textbox","id":"sh/v2xovu9o","slide":18,"name":"text-353","text":"认证、授权、审计","textPreview":"认证、授权、审计","textChars":8,"textLines":1,"bbox":[902,337,235,38]}
+{"kind":"textbox","id":"sh/w36poza9","slide":18,"name":"text-354","text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[900,474,40,30]}
+{"kind":"shape","id":"sh/x4f6x4re","slide":18,"name":"rect-355","bbox":[690,416,470,60]}
+{"kind":"textbox","id":"sh/q5kna5sz","slide":18,"name":"text-356","text":"服务端数据库","textPreview":"服务端数据库","textChars":6,"textLines":1,"bbox":[712,426,180,26]}
+{"kind":"textbox","id":"sh/b6toja94","slide":18,"name":"text-357","text":"持久化、备份、运营数据","textPreview":"持久化、备份、运营数据","textChars":11,"textLines":1,"bbox":[902,425,235,38]}
+{"kind":"shape","id":"sh/t0zqp8bm","slide":18,"name":"rect-358","bbox":[690,504,470,60]}
+{"kind":"textbox","id":"sh/szq9g3uh","slide":18,"name":"text-359","text":"AI 辅助评估","textPreview":"AI 辅助评估","textChars":7,"textLines":1,"bbox":[712,514,180,26]}
+{"kind":"textbox","id":"sh/7yh8nytw","slide":18,"name":"text-360","text":"模型验证、置信度与人工复核","textPreview":"模型验证、置信度与人工复核","textChars":13,"textLines":1,"bbox":[902,513,235,38]}
+{"kind":"shape","id":"sh/6x8retcb","slide":18,"name":"rect-361","bbox":[72,586,1088,54]}
+{"kind":"textbox","id":"sh/h4jqtsby","slide":18,"name":"text-362","text":"当前完成的是前端与本地业务原型；生产化必须补齐后端、认证、安全与 AI 评估体系。","textPreview":"当前完成的是前端与本地业务原型；生产化必须补齐后端、认证、安全与 AI 评估体系。","textChars":41,"textLines":1,"bbox":[94,598,1044,32]}
+{"kind":"notes","id":"nt/y5wne50z","slide":18,"text":"技术追问时先讲当前链路，再讲目标链路。Mock 和 StateFlow 是原型验证手段，不是上线后端；AI 体态识别必须经过模型验证与人工复核。\n\n[Sources]\n- Android 项目源码：app/src/main/java\n- 项目技术边界核查结论"}
+{"kind":"slide","id":"sl/nid43ytk","slide":19,"title":"19","textShapes":4}
+{"kind":"textbox","id":"sh/mt07mlsr","slide":19,"name":"page-marker-363","text":"19","textPreview":"19","textChars":2,"textLines":1,"bbox":[72,62,56,42]}
+{"kind":"textbox","id":"sh/9gb6xgbi","slide":19,"name":"slide-title-364","text":"功能完成度分为可运行、演示与规划","textPreview":"功能完成度分为可运行、演示与规划","textChars":16,"textLines":1,"bbox":[144,60,1036,72]}
+{"kind":"shape","id":"sh/8v2pobax","slide":19,"name":"title-accent-365","bbox":[144,142,154,0]}
+{"kind":"textbox","id":"sh/vitozqt8","slide":19,"name":"page-number-366","text":"19","textPreview":"19","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/xkbq10be","slide":19,"name":"text-367","text":"判断标准：能打开不等于已上线；有接口不等于有后端；有页面不等于 AI 已接入。","textPreview":"判断标准：能打开不等于已上线；有接口不等于有后端；有页面不等于 AI 已接入。","textChars":39,"textLines":1,"bbox":[72,634,1136,28]}
+{"kind":"table","id":"tb/v2h4nyt4","slide":19,"name":"","rows":10,"cols":4,"preview":"能力 | 口径 | 当前证据 | 下一步","bbox":[72,184,1136,430]}
+{"kind":"notes","id":"nt/nid43ytk","slide":19,"text":"面对功能完成度追问，坚持统一标准：有真实截图和可操作流程的叫可运行原型；依赖本地数据的叫演示；没有经过真实服务验证的后端和 AI 只叫规划能力。\n\n[Sources]\n- Android 项目源码与 UI 验证截图\n- docs/verification/ui-booking-conflict-v3.png"}
+{"kind":"slide","id":"sl/zyxsni5k","slide":20,"title":"启动资金来源与使用计划完整明细","textShapes":6}
+{"kind":"shape","id":"sh/dcnixw7e","slide":20,"name":"title-spine-368","bbox":[72,60,10,68]}
+{"kind":"textbox","id":"sh/qpwjmh8n","slide":20,"name":"slide-title-369","text":"启动资金来源与使用计划完整明细","textPreview":"启动资金来源与使用计划完整明细","textChars":15,"textLines":1,"bbox":[104,60,1054,72]}
+{"kind":"textbox","id":"sh/rq50vmp8","slide":20,"name":"page-marker-370","text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[1154,68,54,32]}
+{"kind":"textbox","id":"sh/4nu1krqh","slide":20,"name":"page-number-371","text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/po3itc72","slide":20,"name":"text-372","text":"资金来源","textPreview":"资金来源","textChars":4,"textLines":1,"bbox":[72,176,220,34]}
+{"kind":"textbox","id":"sh/2lczih8r","slide":20,"name":"text-373","text":"资金用途","textPreview":"资金用途","textChars":4,"textLines":1,"bbox":[572,176,220,34]}
+{"kind":"shape","id":"sh/hk3ipcr6","slide":20,"name":"rect-374","bbox":[72,612,1136,42]}
+{"kind":"textbox","id":"sh/dkfmp4zy","slide":20,"name":"text-375","text":"已修正申报书资金来源表中的合计与占比错位；金额总额不变。","textPreview":"已修正申报书资金来源表中的合计与占比错位；金额总额不变。","textChars":28,"textLines":1,"bbox":[94,620,1092,26]}
+{"kind":"table","id":"tb/q5cnipsf","slide":20,"name":"","rows":6,"cols":3,"preview":"来源 | 金额 | 占比","bbox":[72,224,450,300]}
+{"kind":"table","id":"tb/tczm10b2","slide":20,"name":"","rows":9,"cols":3,"preview":"用途 | 金额 | 占比","bbox":[572,224,636,362]}
+{"kind":"notes","id":"nt/zyxsni5k","slide":20,"text":"备答时说明修正逻辑：只按原表四项金额重新计算，不新增资金来源。资金用途表总额与原申报书一致。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第29-31页，表2-3\n- 占比按 15000 元总额重新计算"}
+{"kind":"slide","id":"sl/m1wvqtk3","slide":21,"title":"五年预测采用单一利润表口径","textShapes":7}
+{"kind":"textbox","id":"sh/edk3mdoj","slide":21,"name":"slide-title-376","text":"五年预测采用单一利润表口径","textPreview":"五年预测采用单一利润表口径","textChars":13,"textLines":1,"bbox":[72,60,1050,72]}
+{"kind":"shape","id":"sh/1gbmxs7a","slide":21,"name":"title-accent-377","bbox":[72,142,132,0]}
+{"kind":"textbox","id":"sh/0f2lon6p","slide":21,"name":"page-marker-378","text":"21","textPreview":"21","textChars":2,"textLines":1,"bbox":[1148,62,60,32]}
+{"kind":"textbox","id":"sh/ra9kryp8","slide":21,"name":"page-number-379","text":"21","textPreview":"21","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"shape","id":"sh/qp03yt8n","slide":21,"name":"status-bg-380","bbox":[878,36,298,32]}
+{"kind":"textbox","id":"sh/dcb2t87y","slide":21,"name":"status-text-381","text":"申报规划值 · 非实际经营数据","textPreview":"申报规划值 · 非实际经营数据","textChars":15,"textLines":1,"bbox":[878,40,298,24]}
+{"kind":"textbox","id":"sh/b6d432pc","slide":21,"name":"text-382","text":"关键假设","textPreview":"关键假设","textChars":4,"textLines":1,"bbox":[72,578,140,28]}
+{"kind":"textbox","id":"sh/al43uxor","slide":21,"name":"text-383","text":"收入随服务收费、企业合作与复制业务成熟；成本包含服务、管理与销售投入；所得税按申报书 15% 口径。","textPreview":"收入随服务收费、企业合作与复制业务成熟；成本包含服务、管理与销售投入；所得税按申报书 15% 口径。","textChars":50,"textLines":1,"bbox":[224,574,984,56]}
+{"kind":"textbox","id":"sh/4jax4nqd","slide":21,"name":"text-384","text":"正式运营前需用试点数据重估客单价、复购率、康复师产能与获客成本。","textPreview":"正式运营前需用试点数据重估客单价、复购率、康复师产能与获客成本。","textChars":32,"textLines":1,"bbox":[224,632,984,28]}
+{"kind":"table","id":"tb/hwbylc32","slide":21,"name":"","rows":8,"cols":6,"preview":"项目（元） | 第1年 | 第2年 | 第3年 | 第4年 | 第5年","bbox":[72,190,1136,360]}
+{"kind":"notes","id":"nt/m1wvqtk3","slide":21,"text":"申报书第32页三年预测与第36页五年利润表存在净利润口径差异，本稿只采用完整五年利润表，避免答辩中混用。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第36页，表11"}
+{"kind":"slide","id":"sl/5onypobq","slide":22,"title":"22","textShapes":16}
+{"kind":"textbox","id":"sh/tcjqt8vi","slide":22,"name":"page-marker-385","text":"22","textPreview":"22","textChars":2,"textLines":1,"bbox":[72,48,90,60]}
+{"kind":"textbox","id":"sh/6987itcr","slide":22,"name":"slide-title-386","text":"优势在场景闭环，短板在生产化","textPreview":"优势在场景闭环，短板在生产化","textChars":14,"textLines":1,"bbox":[174,64,1004,68]}
+{"kind":"textbox","id":"sh/7a18rydc","slide":22,"name":"page-number-387","text":"22","textPreview":"22","textChars":2,"textLines":1,"bbox":[1158,665,50,24]}
+{"kind":"textbox","id":"sh/k7qpgjul","slide":22,"name":"text-388","text":"S","textPreview":"S","textChars":1,"textLines":1,"bbox":[72,178,64,58]}
+{"kind":"textbox","id":"sh/58zqpov6","slide":22,"name":"text-389","text":"优势","textPreview":"优势","textChars":2,"textLines":1,"bbox":[146,188,110,36]}
+{"kind":"shape","id":"sh/il87etcv","slide":22,"name":"line-390","bbox":[72,246,302,0]}
+{"kind":"textbox","id":"sh/jmh8nyd0","slide":22,"name":"text-391","text":"校内场地与设备基础\n体育 + 计算机跨学科\n真实原型与活动基础","textPreview":"校内场地与设备基础 | 体育 + 计算机跨学科 | 真实原型与活动基础","textChars":31,"textLines":3,"bbox":[72,266,392,112]}
+{"kind":"textbox","id":"sh/43u9snu5","slide":22,"name":"text-392","text":"W","textPreview":"W","textChars":1,"textLines":1,"bbox":[732,214,74,58]}
+{"kind":"textbox","id":"sh/p43q1sva","slide":22,"name":"text-393","text":"短板","textPreview":"短板","textChars":2,"textLines":1,"bbox":[816,224,110,36]}
+{"kind":"shape","id":"sh/p4z6tcri","slide":22,"name":"line-394","bbox":[732,282,404,0]}
+{"kind":"textbox","id":"sh/436507qx","slide":22,"name":"text-395","text":"后端、认证与 AI 未生产化\n专业服务标准仍需验证\n团队运营产能有限","textPreview":"后端、认证与 AI 未生产化 | 专业服务标准仍需验证 | 团队运营产能有限","textChars":34,"textLines":3,"bbox":[816,302,352,112]}
+{"kind":"textbox","id":"sh/3ixor29c","slide":22,"name":"text-396","text":"O","textPreview":"O","textChars":1,"textLines":1,"bbox":[156,410,68,58]}
+{"kind":"textbox","id":"sh/2honyx8r","slide":22,"name":"text-397","text":"机会","textPreview":"机会","textChars":2,"textLines":1,"bbox":[234,420,110,36]}
+{"kind":"shape","id":"sh/hgf6pcr6","slide":22,"name":"line-398","bbox":[156,478,390,0]}
+{"kind":"textbox","id":"sh/gf65w7ql","slide":22,"name":"text-399","text":"校园与社区日常康复缺口\n体医融合与健康管理趋势\n高校模式具备复制空间","textPreview":"校园与社区日常康复缺口 | 体医融合与健康管理趋势 | 高校模式具备复制空间","textChars":34,"textLines":3,"bbox":[234,498,356,110]}
+{"kind":"textbox","id":"sh/fexon290","slide":22,"name":"text-400","text":"T","textPreview":"T","textChars":1,"textLines":1,"bbox":[790,430,58,58]}
+{"kind":"textbox","id":"sh/udonux8v","slide":22,"name":"text-401","text":"威胁","textPreview":"威胁","textChars":2,"textLines":1,"bbox":[858,440,110,36]}
+{"kind":"shape","id":"sh/1cj61w7q","slide":22,"name":"line-402","bbox":[790,498,354,0]}
+{"kind":"textbox","id":"sh/0bap8rq5","slide":22,"name":"text-403","text":"同质服务被快速复制\n医疗边界和隐私合规风险\n服务质量与现金流压力","textPreview":"同质服务被快速复制 | 医疗边界和隐私合规风险 | 服务质量与现金流压力","textChars":32,"textLines":3,"bbox":[858,518,326,110]}
+{"kind":"shape","id":"sh/krihkz2d","slide":22,"name":"line-404","bbox":[72,642,1090,0]}
+{"kind":"textbox","id":"sh/lsrit4jy","slide":22,"name":"text-405","text":"以校园可达性和连续跟踪做差异化；用转介边界、服务 SOP 与数据安全构筑壁垒。","textPreview":"以校园可达性和连续跟踪做差异化；用转介边界、服务 SOP 与数据安全构筑壁垒。","textChars":39,"textLines":1,"bbox":[72,656,1090,30]}
+{"kind":"notes","id":"nt/5onypobq","slide":22,"text":"SWOT 不停留在罗列。优势要转化为校园试点速度，短板要进入年度计划，机会要通过社区和高校验证，威胁要用合规、SOP 和数据安全应对。\n\n[Sources]\n- 本部＋38＋汤婷婷pdf.pdf，第10-12、25-26页\n- build/ppt-final-20260816/assets/pdf/p26_img01.jpg（SWOT 原始图，仅作内容核对）"}
